@@ -1,16 +1,35 @@
 <img width="450" height="227" alt="cedarlinux1" src="https://github.com/user-attachments/assets/c45e8099-d50b-4567-8f2b-820770458b41" />
 
 # Cedar Linux
-A lightweight, simple, and independent Linux distribution.
 
-## About
+**A lightweight, privacy-focused Linux distribution based on openSUSE Tumbleweed.**
 
-Ceder Linux is an independent Linux distribution focused on simplicity, performance, and giving users a clean Linux experience.
+Cedar Linux aims to provide a simple, fast and comfortable desktop experience without unnecessary bloat, tracking or advertising.
 
-## Installation
+## Features
 
-Installation instructions are available in the Ceder Linux Documentation.
+- Based on openSUSE Tumbleweed
+- Lightweight desktop options: XFCE and GNOME
+- Firefox included as the default web browser, with its normal default settings
+- Privacy-focused design
+- Original Cedar applications and branding
+- Designed for desktop PCs and laptops
+
+## Cedar Applications
+
+- Cedar Setup
+- Cedar Welcome
+- Cedar Settings
+- Cedar Terminal
+- Woodpecker File Manager
+
+## Technology
+
+- Linux kernel
+- openSUSE Tumbleweed
+- C for native Cedar applications
+- HTML, CSS and JavaScript for Cedar Web Edition
 
 ## License
 
-Ceder Linux is open-source software licensed under the GNU General Public License v2.0.
+Cedar Linux is open-source software. See [LICENSE](LICENSE).
